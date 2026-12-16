@@ -1,8 +1,11 @@
 # work-read
-Read books or wikipedia while you work. Linux (and X11) only at the moment.
+Read books or wikipedia while you work. 
+
+Place a small overlay over a window with text it. The overlay automatically slowly moves through book, disappears when the window has focus. Shift to enter window, shift plus move from left to go back, shift plus right to forward.
+
+Linux (and X11) only at the moment because I use linux and all the non X window managers have different ad hoc logic for finding window geometry.
 
 AI-generated and unreviewed. However, you can run this in a jail with `pip-vm` (my python jailing tool. `pip-vm` is also AI-generated and unreviewed at the moment...
-
 
 ## Installatiopn
 `pipx install work-read`
